@@ -1,5 +1,7 @@
 # Geometric Logo Blueprint
 
+> **Now part of [Kosha](https://github.com/blisse-code/kosha)**, a collection of agent skills for running real design projects with AI. This repo stays the home of `geometric-logo-blueprint`, and Kosha ships a pinned copy of it. Install just this skill with `npx kosha-skills add geometric-logo-blueprint`, or the whole collection with `npx kosha-skills add --all`.
+
 A Claude skill that designs and revises logo marks on a geometric blueprint: a short list of rules that rebuilds the mark exactly, from a blank canvas, without measuring.
 
 ![The process, step by step](examples/process.gif)
